@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🚀 AI Resume Analyzer</h1>
+
+    <input type="file" id="resumeInput">
+    <br>
+    <button onclick="analyzeResume()">Analyze Resume</button>
+
+    <div id="loading" class="hidden">Analyzing...</div>
+
+    <div id="output" class="hidden">
+        <h3>Analysis Result</h3>
+        <p id="score"></p>
+        <p id="skills"></p>
+        <p id="feedback"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
